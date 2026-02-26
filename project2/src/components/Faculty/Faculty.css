@@ -1,0 +1,37 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.faculty {
+    width: 100%; /* Make it full-width */
+    padding: 20px;
+    margin: 20px;
+    box-sizing: border-box; /* Ensures padding doesn’t increase the width */
+}
+
+.faculty-list {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    white-space: nowrap;
+    padding: 10px;
+}
+
+.faculty-card {
+    flex: 0 0 150px; /* Smaller width */
+}
+
+.faculty-card img {
+    width: 120px;  /* Set fixed width */
+    height: 120px; /* Set fixed height */
+    object-fit: cover; /* Crop image to fit without distortion */
+    border-radius: 50%; /* Optional: Makes it circular */
+}
+
+.faculty-title {
+    color: black; /* Or any contrasting color */
+    text-align: center;
+}
+
+
+  

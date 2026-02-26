@@ -1,0 +1,55 @@
+.container {
+  max-width: 800px;
+  margin: 16px;
+  padding: 24px;
+}
+
+.degree-category-title {
+  text-align: center;
+  padding: 20px;
+  font-weight: bold;
+  text-transform: capitalize;
+  background-color: #f0a52d;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 1px 1px 3px #000;
+}
+
+.degree-card {
+  margin-top: 20px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  box-shadow: 3px 3px 6px #000;
+}
+
+
+.accordion-summary {
+  display: block;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  padding: 16px;
+  background-color: #f5f5f5;
+}
+
+.accordion-summary-icon {
+  font-size: 18px;
+  margin-left: 8px;
+}
+
+.accordion-details {
+  padding: 16px;
+}
+
+.concentration-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.concentration-item {
+  margin-bottom: 8px;
+}
+
+.concentration-text {
+  font-size: 14px;
+}

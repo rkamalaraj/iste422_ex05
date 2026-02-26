@@ -1,0 +1,44 @@
+/* Coop.css */
+.container {
+    max-height: 600px; /* Limits table height to fit ~15 rows */
+    overflow-y: auto;  /* Enables scrolling */
+    
+}
+
+/* Title Styling */
+.title {
+    text-align: center;
+    margin: 10px; /* Matches table body spacing */
+    color: #000; /* Orange accent */
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Table Header */
+.MuiTableHead-root {
+    background-color: #f0a52d !important; /* Dark orange background */
+}
+
+.MuiTableCell-head {
+    color: white !important; /* White text for contrast */
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Table Row Styling */
+.MuiTableRow-root:nth-child(even) {
+    background-color: #fffaf1; /* Light orange tint for alternating rows */
+}
+
+/* Table Cell */
+.MuiTableCell-body {
+    color: #333; /* Dark gray text */
+    font-size: 14px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Paper Container */
+.MuiPaper-root {
+    border-radius: 10px;
+}
+

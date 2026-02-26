@@ -1,0 +1,73 @@
+/* About.css */
+
+/* Container for the header */
+.header {
+    position: relative;
+    width: 100%;
+    height: 60em; /* Adjust as needed */
+    overflow: hidden;
+}
+
+/* Container for the header image */
+.header-img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Ensure the image fills the container while keeping its proportions */
+.header-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Semi-transparent white overlay for text and button */
+.header-whitebox {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.7); /* Semi-transparent white */
+    padding: 20px 40px;
+    border-radius: 8px;
+    text-align: center;
+    max-width: 70%; /* Adjust width as needed */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Subtitle style for the about section */
+.about-subtitle {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+/* Optional: additional styles for any <h1> within the overlay */
+.header-whitebox h1 {
+    margin: 0 0 10px;
+    color: #333;
+}
+
+/* Style for the description paragraph */
+.header-whitebox p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Button styling */
+.button {
+    margin-top: 15px;
+    background-color: #f39c12 !important;
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+/* Button hover effect */
+.button:hover {
+    background-color: #e67e22 !important;
+}
+
